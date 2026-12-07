@@ -1,0 +1,59 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "gpu": "NVIDIA L4",
+  "model_load_seconds": 66.53388089099997,
+  "median_generation_seconds": 4.899780078500044,
+  "total_generation_seconds": 49.06088413799989,
+  "results": [
+    {
+      "image": 1,
+      "seed": 100,
+      "generation_seconds": 4.798740453999926
+    },
+    {
+      "image": 2,
+      "seed": 101,
+      "generation_seconds": 4.835684842999854
+    },
+    {
+      "image": 3,
+      "seed": 102,
+      "generation_seconds": 4.8530614579999565
+    },
+    {
+      "image": 4,
+      "seed": 103,
+      "generation_seconds": 4.882521474999976
+    },
+    {
+      "image": 5,
+      "seed": 104,
+      "generation_seconds": 4.877365442000155
+    },
+    {
+      "image": 6,
+      "seed": 105,
+      "generation_seconds": 4.917038682000111
+    },
+    {
+      "image": 7,
+      "seed": 106,
+      "generation_seconds": 4.940836461000345
+    },
+    {
+      "image": 8,
+      "seed": 107,
+      "generation_seconds": 4.965860944999804
+    },
+    {
+      "image": 9,
+      "seed": 108,
+      "generation_seconds": 4.984230875999856
+    },
+    {
+      "image": 10,
+      "seed": 109,
+      "generation_seconds": 5.0055435019999095
+    }
+  ]
+}
